@@ -1,0 +1,20 @@
+font8x8_basic - 8x8 monochrome bitmap font, Public Domain.
+ * Fetched verbatim (byte-for-byte, only the C type changed from the
+ * original `char` to `unsigned char` to avoid signedness noise - no
+ * glyph data was edited) from:
+ *   https://github.com/dhepper/font8x8/blob/master/font8x8_basic.h
+ * That file's own header states "Author: Daniel Hepper <daniel@hepper.net>
+ * / License: Public Domain", itself based on the classic public-domain
+ * IBM PC/VGA font data assembled by Marcel Sondaar. Full notice kept in
+ * licenses/font8x8-license.txt. Kept as the complete, unmodified 128-
+ * entry table (not trimmed to just what Nikwi's own a-z password screen
+ * needs) specifically so this file stays byte-identical to upstream and
+ * trivially re-diffable if it's ever refreshed - the unused control-code
+ * rows are all-zero anyway, ~1KB total either way.
+ *
+ * Indexing/bit convention matches the upstream project's own documented
+ * usage exactly (do not "fix" this without re-checking against a real
+ * rendered glyph first - it looks backwards from a naive row-major read
+ * if you only stare at the hex): for character code c, row y (0=top,
+ * 7=bottom), column x (0=left, 7=right): pixel (x,y) is lit when
+ * `font8x8_basic[c][y] & (1 << x)` is nonzero.

@@ -4,7 +4,7 @@ Pocket Tactics - runner for the Datafrog SF3500
 Pocket Tactics is a GameBoy-styled tactics game by Team Potato (GBJAM 8, 2020):
 https://team-potato.itch.io/pocket-tactics   Source: https://gitlab.com/team-potato/pocket_tactics
 
-This port contains NO game data. It is only the engine side: a build of the open source Godot 3.3.4
+This port contains NO game data. It is only the engine side: a build of the open source Godot 3.5.3
 engine for this handheld (no GPU here, so it draws in software), plus the launcher. You supply the game:
 
 1. Download pocket-tactics-linux.zip from the itch.io page above (free).

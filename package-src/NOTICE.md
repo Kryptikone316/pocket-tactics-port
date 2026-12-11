@@ -3,9 +3,9 @@
 This package contains no part of the game Pocket Tactics. It runs the game file you provide yourself.
 
 ## What is in here
-- `pockettactics.mipsel`: the Godot Engine 3.3.4 (stable) with two additions for the Datafrog SF3500:
+- `pockettactics.mipsel`: the Godot Engine 3.5.3 (stable) with two additions for the Datafrog SF3500:
   a software 2D renderer (`drivers/sw/`) and a platform layer (`platform/sf3500/`). Godot is MIT licensed
-  (Copyright (c) 2007-2021 Juan Linietsky, Ariel Manzur; Copyright (c) 2014-2021 Godot Engine contributors);
+  (Copyright (c) 2014-present Godot Engine contributors; Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur);
   its licence and third-party notices (FreeType, libpng, zlib, PCRE2, stb_vorbis, and others) are in `licenses/`.
 - The platform layer's display, sound and pad glue is derived from TreeFrogUI's SF3000 patches, distributed under
   GPL-compatible terms.
